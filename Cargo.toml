@@ -1,0 +1,33 @@
+[package]
+name = "cargo-size"
+version = "0.1.1"
+edition = "2021"
+description = "Tool to check and compare binary sizes of Rust projects"
+license = "Apache-2.0 OR MIT"
+repository = "https://github.com/abhinav-1305/cargo-size"
+homepage = "https://github.com/abhinav-1305/cargo-size"
+documentation = "https://docs.rs/cargo-size"
+readme = "README.md"
+keywords = ["cargo", "binary", "size", "analysis", "tool"]
+categories = ["development-tools", "command-line-utilities"]
+authors = ["Abhinav Kumar abhinavkumar130503@gmail.com"]
+rust-version = "1.70"
+
+[[bin]]
+name = "cargo-size"
+path = "src/main.rs"
+
+[dependencies]
+clap = { version = "4.4", features = ["derive"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+anyhow = "1.0"
+reqwest = { version = "0.11", features = ["json"] }
+tokio = { version = "1.0", features = ["full"] }
+comfy-table = "7.0"
+indicatif = "0.17"
+chrono = { version = "0.4", features = ["serde"] }
+regex = "1.10"
+
+[dev-dependencies]
+tempfile = "3.8"
